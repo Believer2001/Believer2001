@@ -63,3 +63,31 @@
 * ☁️ **AWS Cloud Architecting** & **AWS Data Engineering** (AWS Academy).
 * 🌐 **Cisco Networking Associate**.
 
+
+
+## 📂 Portfolio de Projets
+
+### 🐘 Big Data & Data Engineering
+* **[Orchestration Pipeline Airflow](https://github.com/Believer2001/Orchestration-d-un-pipeline-Big-Data-avec-Apache-Airflow)** : Automatisation de flux de données.
+* **[Kafka Streams Processing](https://github.com/Believer2001/Kafka-streams-processing)** : Traitement de flux de données en temps réel.
+* **[Data Warehouse Distribué](https://github.com/Believer2001/Data_Warehouse_Distribu-)** : Architecture de stockage massive.
+* **[Atelier Architecture Lambda](https://github.com/Believer2001/Atelier-de-big-data-proccessing-architecture-lambda)** : Implémentation du pattern Lambda pour le Big Data.
+
+### 🏗️ Architectures Microservices & Backend
+* **[CQRS & Event Sourcing (Axon)](https://github.com/Believer2001/Microservice_CQRS_Even_sourcing_Axon_server)** : Architecture distribuée hautement scalable.
+* **[E-commerce Microservices](https://github.com/Believer2001/E-commerce-Microservice)** : Système complet avec Spring Boot.
+* **[Digital Banking](https://github.com/Believer2001/Digital_Banking)** : Gestion bancaire avec architecture microservices.
+* **[Event-Driven Architecture Kafka](https://github.com/Believer2001/Even-Driven-Architecture-avec-Kafka-)** : Communication asynchrone entre services.
+
+### 🛡️ Cloud, DevOps & Sécurité
+* **[SOC Moderne Wazuh sur AWS](https://github.com/Believer2001/SOC-Moderne-Avec-Wazuh-Sur-AWS)** : Déploiement d'un centre de sécurité opérationnel.
+* **[Supervision Centralisée AWS](https://github.com/Believer2001/supervision_centralisee_sous_-AWS)** : Monitoring d'infrastructure Cloud.
+* **[Infrastructure Cloud Frontend](https://github.com/Believer2001/frontend_projet_cloud_Infra)** : Gestion de l'interface pour déploiement Cloud.
+* **[Bash WIFI Management](https://github.com/Believer2001/Bash_Script_WIFI_Management)** : Automatisation système en Bash.
+
+### 🤖 Intelligence Artificielle & Machine Learning
+* **[Handwriting Digit Recognition](https://github.com/Believer2001/HandwrittingDigit)** : Reconnaissance de chiffres manuscrits (Deep Learning).
+
+### 📱 Autres Projets (Mobile & Web)
+* **[QuizApp Android](https://github.com/Believer2001/QuizApp_android)** : Application mobile native Java.
+* **[Learning Platform NoSQL](https://github.com/Believer2001/learning-platform-nosql)** : Gestion de contenu avec bases de données non-relationnelles.
